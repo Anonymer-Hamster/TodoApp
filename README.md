@@ -1,0 +1,3 @@
+﻿# TodoApp
+
+Eine einfache Aufgabenverwaltung für die Übung 4 aus Software Engineering.
