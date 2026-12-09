@@ -1,6 +1,6 @@
-﻿Einkaufen gehen
-Hausübung machen
-Wohnung putzen
+﻿[hoch] Einkaufen gehen
+[hoch] Hausübung machen
+[mittel] Wohnung putzen
 Wäsche waschen
 Geburtstagsgeschenk kaufen
 Zahnarzttermin ausmachen
