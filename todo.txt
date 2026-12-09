@@ -1,6 +1,6 @@
 ﻿[hoch] Einkaufen gehen
 [hoch] Hausübung machen
 [mittel] Wohnung putzen
-Wäsche waschen
-Geburtstagsgeschenk kaufen
-Zahnarzttermin ausmachen
+[niedrig] Wäsche waschen
+[mittel] Geburtstagsgeschenk kaufen
+[niedrig] Zahnarzttermin ausmachen
