@@ -4,3 +4,4 @@
 [niedrig] Wäsche waschen
 [mittel] Geburtstagsgeschenk kaufen
 [niedrig] Zahnarzttermin ausmachen
+FEHLER: Diese Zeile gehört nicht in die Liste!!!
