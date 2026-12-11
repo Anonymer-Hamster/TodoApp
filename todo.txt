@@ -5,3 +5,4 @@
 [mittel] Geburtstagsgeschenk kaufen
 [niedrig] Zahnarzttermin ausmachen
 [mittel] Steuererklärung (halbfertig, noch in Arbeit)
+[hoch] Für die Git-Übung lernen 
